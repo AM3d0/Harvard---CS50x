@@ -1,0 +1,25 @@
+10 HTML tags:
+<nav>
+<div>
+<button>
+<h1>
+<p>
+<a>
+<img>
+<ul>
+<li>
+<link>
+
+
+5 CSS properties:
+text-align
+font-size
+padding
+background-color
+border-radius
+
+
+Javascript use: Javascript was used by bootstrap and by myself for the quiz. I implemented what we learned from the first excersice about the quiz und the feedback one can get
+when answering a question right or wrong. The answers blocks are filled with either green or red color, depending on which answer was selected
+
+Bootstrap: bootstrap was used for layouts like navigation bar, boxes and tables. 

@@ -1,0 +1,25 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    sell
+{% endblock %}
+
+
+{% block main %}
+    <h1>Sell</h1>
+    <form action="/sell" method="post">
+        <select name="symbol">
+            <option disabled selected value="">Choose Stock</option>
+            {% for symbol in symbols %}
+                <option value="{{ symbol.stock_symbol }}">{{ symbol.stock_symbol }}</option>
+            {% endfor %}
+        </select>
+        <p></p>
+        <input autocomplete="off" autofocus class="form-control mx-auto w-auto" name="shares" placeholder="quantity" type="number" min="1">
+        <p></p>
+        <button class="btn btn-primary" type="submit"> Sell </button>
+    </form>
+{% endblock %}
+
+
+

@@ -1,0 +1,3 @@
+1.) I would also take into consideration, how often a song has been played. By only calculation the average of energy, valence, and danceability
+one could get an idea about the mood of the songs (relaxed music or energyful)
+2.) Since we are talking about 2018, the listener could have changed his music taste. Therefore we might have a look at the artists name.

@@ -1,0 +1,12 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Quoted
+{% endblock %}
+
+{% block main %}
+    <h1>{{ stock.name }}</h1>
+    <h1> Current Price: {{stock.price}} $</h1>
+    <h1> Symbol: {{stock.symbol}}</h1>
+
+{% endblock %}

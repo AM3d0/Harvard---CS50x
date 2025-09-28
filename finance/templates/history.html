@@ -1,0 +1,38 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    history
+{% endblock %}
+
+{% block main %}
+
+    <form action = "/history" method = "get">
+        <h1>History</h1>
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>Stock</th>
+                    <th>Shares</th>
+                    <th>Price</th>
+                    <th>Transaction Type</th>
+                    <th>Transaction Date</th>
+
+                </tr>
+            </thead>
+            <tbody>
+                {%for info in history %}
+                <tr>
+                    <td>{{ info.stock_symbol }}</td>
+                    <td>{{ info.shares }}</td>
+                    <td>{{ info.price }}</td>
+                    <td>{{ info.transaction_type}}</td>
+                    <td>{{ info.transaction_time}}</td>
+                </tr>
+                {%endfor%}
+            </tbody>
+        </table>
+
+    </form>
+
+
+{% endblock %}

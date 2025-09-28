@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+        <link href="styles.css" rel="stylesheet">
+        <title>Quiz</title>
+        <script>
+            document.addEventListener('DOMContentLoaded', function Click() {
+
+                let correctAnswer = document.querySelector(".correct");
+                    correctAnswer.addEventListener("click", function(){
+                        correctAnswer.style.backgroundColor = "green";
+                        document.querySelector("#feedback").innerHTML = "Correct!";
+                    });
+
+                let wrongAnswer = document.querySelectorAll(".wrong");
+                    for(let i = 0; i < wrongAnswer.length; i++){
+                        wrongAnswer[i].addEventListener("click", function Click(){
+                            wrongAnswer[i].style.backgroundColor = "red";
+                            document.querySelector("#feedback").innerHTML = "Incorrect!"
+                        });
+                    }
+
+                });
+
+
+        </script>
+    </head>
+    <body>
+
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                      data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                      aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+
+              <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav">
+                  <li class="nav-item">
+                    <a class="nav-link" href="index.html">Homepage</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="differences.html" >PWA | Native Apps</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="pwa.html" >How To PWA</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </nav>
+        <div class = "header">
+            <h1>Quiz Time!</h1>
+        </div>
+
+        <div class="container">
+            <div class="section">
+                <hr>
+                <h3>Select every correct statement on PWA</h3>
+                <button class= "wrong"> PWA need connection </button>
+                <button class= "wrong"> You need to learn C for PWA </button>
+                <button class= "correct"> PWA is single code based </button>
+
+                <p id = "feedback"></p>
+            </div>
+        </div>
+    </body>
+</html>

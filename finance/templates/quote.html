@@ -1,0 +1,16 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Quote
+{% endblock %}
+
+{% block main %}
+    <form action = "/quote" method = "post">
+        <h1> Look up for a stock </h1>
+        <p> </p>
+        <input autocomplete="off" autofocus class="form-control mx-auto w-auto" name="symbol" placeholder="Search for stock" type="text">
+        <p> </p>
+        <button class="btn btn-primary" type="submit"> Search </button>
+    </form>
+
+{% endblock %}

@@ -1,0 +1,20 @@
+sort1 uses: Bubble Sort
+
+How do you know?:
+Since merge was the fastest in sorting reversed and random list, we need to decide between bubble Sort and selection sort.
+The main difference between Bubble Sort und Selection Sort is especially when the list is sorted. In this case, bubble sort
+is faster than selection sort, since time complexity for Bubble Sort in best case is O(n) and for Selection Sort it is O(n²).
+Therefore sort1 is Bubble Sort. Additionally there was a slight difference in compiling speed when the list was reversed.
+sort 2 was the fastet, which means, it has to be merge sort. Sort 1(bubble sort) was slightly slower than Sort 3(selection sort).
+Even though the time complexity is the same in both cases, there are mich more swap operation in bubble sort than selection sort,
+which makes selection sort a bit faster.
+
+sort2 uses: Merge Sort
+
+How do you know?: Explanation above. (Merge Sort was the fastet when it comes to reversed and random lists.
+Reason is the time complexity of O(n logn) which is faster than O(n²).)
+
+sort3 uses: Selection Sort
+
+How do you know?: Explanation above. (Slowest in Sorted List, since it has the time complexity of O(n²).
+Compared to the others, it is the slowest)

@@ -1,0 +1,57 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    buy
+{% endblock %}
+
+{% block main %}
+
+    <h1> Cash Balance: {{"%.2f"|format(cashBalance)}} $</h1>
+    <p></p>
+    <form method="POST" action="/">
+        <h3 class="d-inline">Add Cash:  </h3>
+        <input type="hidden" name="action" value="increase">
+        <input autocomplete="off" autofocus class="form-control mx-auto w-auto d-inline" name="add" placeholder="Add Cash" type="number" min = "0">
+        <p></p>
+        <button type="submit" class="btn btn-primary d-inline">Add</button>
+    </form>
+    <p></p>
+    <p></p>
+    <h2>All Stocks</h2>
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Stock</th>
+                <th>Shares</th>
+                <th>Current Price</th>
+                <th>Total Value</th>
+
+            </tr>
+        </thead>
+        <tbody>
+            {%for stats in allstats %}
+            <tr>
+                <td>{{ stats.stock_symbol }}</td>
+                <td>{{ stats.total_shares }}</td>
+                <td>{{ stats.current_price }}</td>
+                <td>{{ "%.2f"|format(stats.total_value) }}</td>
+            </tr>
+            {%endfor%}
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="2"></td>
+                <td><b>Cash</b></td>
+                <td>{{"%.2f"|format(cashBalance)}}</td>
+            </tr>
+            <tr>
+                <td colspan="2"></td>
+                <td><b>TOTAL</b></td>
+                <td>{{"%.2f"|format(total)}}</td>
+            </tr>
+        </tfoot>
+    </table>
+
+
+
+{% endblock %}
